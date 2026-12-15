@@ -1,0 +1,67 @@
+SkillSwap final QA
+Two independent Node VM runs of actual app functions. Simulated DOM and storage; no real audio or browser rendering. Chromium file navigation blocked by administrator.
+
+RUN 1
+┌─────────┬────────────────────────────────────────────┬──────┐
+│ (index) │ name                                       │ pass │
+├─────────┼────────────────────────────────────────────┼──────┤
+│ 0       │ '3-credit booking from 10'                 │ true │
+│ 1       │ '5-credit booking with 4'                  │ true │
+│ 2       │ 'Own offer'                                │ true │
+│ 3       │ 'Taken slot'                               │ true │
+│ 4       │ 'Fourth active booking'                    │ true │
+│ 5       │ 'Overlapping booking'                      │ true │
+│ 6       │ 'Cancel five hours before'                 │ true │
+│ 7       │ 'Cancel one hour before'                   │ true │
+│ 8       │ 'Cancel completed session'                 │ true │
+│ 9       │ 'Complete before start'                    │ true │
+│ 10      │ 'Complete after start'                     │ true │
+│ 11      │ 'Duplicate rating'                         │ true │
+│ 12      │ 'Offer without slot'                       │ true │
+│ 13      │ 'Persistence serialization'                │ true │
+│ 14      │ 'Past and out-of-window slots blocked'     │ true │
+│ 15      │ 'Mentor overlap blocked'                   │ true │
+│ 16      │ 'Started cancellation blocked'             │ true │
+│ 17      │ 'Only mentor completes'                    │ true │
+│ 18      │ 'Rating before completion blocked'         │ true │
+│ 19      │ 'Credit conservation after late refund'    │ true │
+│ 20      │ 'Malformed storage rejected'               │ true │
+│ 21      │ 'Mute and volume storage round trip'       │ true │
+│ 22      │ 'Speech cancel invalidates current speech' │ true │
+│ 23      │ 'Tip fact quiz cycle'                      │ true │
+│ 24      │ 'Quiz scoring'                             │ true │
+│ 25      │ 'Screen reader disables speech'            │ true │
+└─────────┴────────────────────────────────────────────┴──────┘
+
+RUN 2
+┌─────────┬────────────────────────────────────────────┬──────┐
+│ (index) │ name                                       │ pass │
+├─────────┼────────────────────────────────────────────┼──────┤
+│ 0       │ '3-credit booking from 10'                 │ true │
+│ 1       │ '5-credit booking with 4'                  │ true │
+│ 2       │ 'Own offer'                                │ true │
+│ 3       │ 'Taken slot'                               │ true │
+│ 4       │ 'Fourth active booking'                    │ true │
+│ 5       │ 'Overlapping booking'                      │ true │
+│ 6       │ 'Cancel five hours before'                 │ true │
+│ 7       │ 'Cancel one hour before'                   │ true │
+│ 8       │ 'Cancel completed session'                 │ true │
+│ 9       │ 'Complete before start'                    │ true │
+│ 10      │ 'Complete after start'                     │ true │
+│ 11      │ 'Duplicate rating'                         │ true │
+│ 12      │ 'Offer without slot'                       │ true │
+│ 13      │ 'Persistence serialization'                │ true │
+│ 14      │ 'Past and out-of-window slots blocked'     │ true │
+│ 15      │ 'Mentor overlap blocked'                   │ true │
+│ 16      │ 'Started cancellation blocked'             │ true │
+│ 17      │ 'Only mentor completes'                    │ true │
+│ 18      │ 'Rating before completion blocked'         │ true │
+│ 19      │ 'Credit conservation after late refund'    │ true │
+│ 20      │ 'Malformed storage rejected'               │ true │
+│ 21      │ 'Mute and volume storage round trip'       │ true │
+│ 22      │ 'Speech cancel invalidates current speech' │ true │
+│ 23      │ 'Tip fact quiz cycle'                      │ true │
+│ 24      │ 'Quiz scoring'                             │ true │
+│ 25      │ 'Screen reader disables speech'            │ true │
+└─────────┴────────────────────────────────────────────┴──────┘
+
